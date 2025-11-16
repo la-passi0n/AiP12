@@ -1,0 +1,10 @@
+{
+  "products": [
+    {
+      "name": "Кофе",
+      "price": 100,
+      "weight": 250,
+      "available": true
+    }
+  ]
+}
